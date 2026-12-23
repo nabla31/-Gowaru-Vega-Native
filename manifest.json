@@ -1,0 +1,15 @@
+[
+  {
+    "type": "source",
+    "name": "nabla31",
+    "disabled": false
+  },
+  {
+    "display_name": "Coflix",
+    "value": "coflix",
+    "version": "2.2.1",
+    "icon": "https://coflix.gold/images/favicon-coflix.png",
+    "type": "global",
+    "disabled": false
+  }
+]
